@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prem Restaurant</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f8f8f8;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4');
+    background-size:cover;
+    background-position:center;
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:4rem;
+    margin-bottom:10px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:20px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    margin:5px;
+    background:#ff6b00;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#e05d00;
+}
+
+section{
+    padding:70px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:2.5rem;
+    margin-bottom:40px;
+    color:#ff6b00;
+}
+
+.about{
+    text-align:center;
+    max-width:900px;
+    margin:auto;
+    line-height:1.8;
+}
+
+.menu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.card h3{
+    color:#ff6b00;
+    margin-bottom:15px;
+}
+
+.features{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.feature{
+    background:white;
+    padding:20px;
+    text-align:center;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.reviews{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.review{
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.contact{
+    text-align:center;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+@media(max-width:768px){
+    .hero h1{
+        font-size:2.5rem;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <h1>Prem Restaurant</h1>
+        <p>⭐ 4.5 Rating (91 Reviews) | Family • Chinese • North Indian</p>
+        <a href="tel:09279770770" class="btn">Call Now</a>
+        <a href="#" class="btn">Reserve Table</a>
+    </div>
+</header>
+
+<section>
+    <h2 class="section-title">About Us</h2>
+    <div class="about">
+        <p>
+            Welcome to Prem Restaurant, one of Kurji's favorite family dining destinations.
+            Enjoy delicious North Indian and Chinese cuisine prepared with fresh ingredients,
+            authentic flavors, and exceptional hospitality.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Our Specialties</h2>
+
+    <div class="menu-grid">
+        <div class="card">
+            <h3>North Indian</h3>
+            <ul>
+                <li>Butter Chicken</li>
+                <li>Kadai Paneer</li>
+                <li>Dal Makhani</li>
+                <li>Butter Naan</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Chinese</h3>
+            <ul>
+                <li>Hakka Noodles</li>
+                <li>Chilli Chicken</li>
+                <li>Fried Rice</li>
+                <li>Manchurian</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>Family Dining</h3>
+            <ul>
+                <li>Reservations Available</li>
+                <li>Happy Hour Food</li>
+                <li>Comfortable Seating</li>
+                <li>Group Dining</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Why Choose Us?</h2>
+
+    <div class="features">
+        <div class="feature">⭐ 4.5 Star Rating</div>
+        <div class="feature">🍽 Fresh Food</div>
+        <div class="feature">💰 ₹200–₹400 Per Person</div>
+        <div class="feature">👨‍👩‍👧‍👦 Family Friendly</div>
+        <div class="feature">📍 Prime Location</div>
+        <div class="feature">📞 Easy Reservations</div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Customer Reviews</h2>
+
+    <div class="reviews">
+        <div class="review">
+            ⭐⭐⭐⭐⭐
+            <p>"Great food and excellent service. Perfect for family dinners."</p>
+        </div>
+
+        <div class="review">
+            ⭐⭐⭐⭐⭐
+            <p>"One of the best restaurants in Kurji. Highly recommended."</p>
+        </div>
+
+        <div class="review">
+            ⭐⭐⭐⭐⭐
+            <p>"Affordable pricing and amazing taste."</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact">
+    <h2 class="section-title">Contact Us</h2>
+
+    <p><strong>📍 Address:</strong><br>
+    4th Floor, New Saraswati Chandra Market,<br>
+    Kurji, Patna, Bihar 800010</p>
+
+    <br>
+
+    <p><strong>📞 Phone:</strong> 092797 70770</p>
+
+    <br>
+
+    <p><strong>🕒 Opening Time:</strong> 8:30 AM</p>
+
+    <br>
+
+    <a href="tel:09279770770" class="btn">Call Restaurant</a>
+</section>
+
+<footer>
+    <p>© 2026 Prem Restaurant | Good Food, Great Memories.</p>
+</footer>
+
+</body>
+</html>
